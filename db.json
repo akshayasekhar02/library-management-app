@@ -1,0 +1,81 @@
+
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "copies": 4
+    },
+    {
+      "id": 2,
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam",
+      "category": "Biography",
+      "copies": 3
+    },
+    {
+      "id": 3,
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen",
+      "category": "Technology",
+      "copies": 2
+    },
+    {
+      "id": 4,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classic",
+      "copies": 5
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Ananya Sharma",
+      "email": "ananya@example.com",
+      "course": "CSE"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Kumar",
+      "email": "rahul@example.com",
+      "course": "ECE"
+    },
+    {
+      "id": 3,
+      "name": "Priya Reddy",
+      "email": "priya@example.com",
+      "course": "EEE"
+    }
+  ],
+
+  "withdrawals": [
+    {
+      "id": 1,
+      "userId": 1,
+      "bookId": 2,
+      "issueDate": "2026-12-02",
+      "dueDate": "2026-12-16",
+      "returned": false
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "bookId": 1,
+      "issueDate": "2026-11-25",
+      "dueDate": "2026-12-09",
+      "returned": false
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "bookId": 3,
+      "issueDate": "2026-11-20",
+      "dueDate": "2026-12-04",
+      "returned": false
+    }
+  ]
+}
